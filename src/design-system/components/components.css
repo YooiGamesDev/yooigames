@@ -1,0 +1,360 @@
+/* ==========================================================================
+   YooiGames Design System — Flat, Crisp Studio Components (Zero AI Fluff)
+   ========================================================================== */
+
+/* ---------- Button ---------- */
+.ds-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: 48px;
+  padding: 0.78rem 1.75rem;
+  border-radius: 6px;
+  border: 2px solid transparent;
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  cursor: pointer;
+  user-select: none;
+  transition:
+    background-color var(--dur-fast) var(--ease-snappy),
+    color var(--dur-fast) var(--ease-snappy),
+    border-color var(--dur-fast) var(--ease-snappy),
+    transform var(--dur-fast) var(--ease-snappy);
+}
+
+.ds-btn--sm {
+  min-height: 38px;
+  padding: 0.5rem 1.1rem;
+  font-size: 0.78rem;
+}
+
+.ds-btn--lg {
+  min-height: 52px;
+  padding: 0.9rem 2.1rem;
+  font-size: 0.95rem;
+}
+
+.ds-btn--full {
+  width: 100%;
+}
+
+/* Primary: Flat Supercell Blue */
+.ds-btn--primary {
+  background-color: var(--color-brand-blue);
+  color: var(--color-white);
+}
+
+.ds-btn--primary:hover {
+  background-color: var(--color-brand-blue-hover);
+  transform: translateY(-1px);
+}
+
+.ds-btn--primary:active {
+  transform: translateY(1px);
+}
+
+/* Accent: Solid Black or White depending on context */
+.ds-btn--accent {
+  background-color: var(--color-brand-blue);
+  color: var(--color-white);
+}
+
+.ds-btn--accent:hover {
+  background-color: var(--color-brand-blue-hover);
+  transform: translateY(-1px);
+}
+
+.ds-btn--accent:active {
+  transform: translateY(1px);
+}
+
+/* Ghost Light: Crisp White over real gameplay video */
+.ds-btn--ghost {
+  background-color: var(--color-white);
+  color: var(--color-black);
+}
+
+.ds-btn--ghost:hover {
+  background-color: #e8edf2;
+  transform: translateY(-1px);
+}
+
+/* Ghost Dark: Crisp Black Outline on White */
+.ds-btn--ghost-dark {
+  background-color: transparent;
+  color: var(--color-black);
+  border-color: var(--color-black);
+}
+
+.ds-btn--ghost-dark:hover {
+  background-color: var(--color-black);
+  color: var(--color-white);
+}
+
+/* ---------- Badge (minimal inline metadata only) ---------- */
+.ds-badge {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-brand-blue);
+}
+
+.ds-badge--coral,
+.ds-badge--teal,
+.ds-badge--parchment,
+.ds-badge--slate {
+  background: transparent;
+  padding: 0;
+}
+
+/* ---------- Card ---------- */
+.ds-card {
+  border-radius: 8px;
+  padding: var(--space-6);
+  background-color: var(--color-white);
+  color: var(--color-text-dark);
+  border: 1px solid var(--color-border-subtle);
+  transition: transform var(--dur-med) var(--ease-snappy);
+}
+
+.ds-card--interactive:hover {
+  transform: translateY(-2px);
+}
+
+/* ---------- Section ---------- */
+.ds-section {
+  position: relative;
+  padding-block: clamp(4.5rem, 8.5vh, 6.75rem);
+  scroll-margin-top: var(--nav-height);
+}
+
+.ds-section--parchment {
+  background-color: var(--color-white);
+  color: var(--color-text-dark);
+}
+
+.ds-section--slate {
+  background-color: var(--color-surface-light);
+  color: var(--color-text-dark);
+}
+
+.ds-section--deep {
+  background-color: var(--color-surface-light);
+  color: var(--color-text-dark);
+}
+
+.ds-section--teal {
+  background-color: var(--color-white);
+  color: var(--color-text-dark);
+}
+
+.ds-section__head {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-bottom: var(--space-10);
+  max-width: 680px;
+}
+
+.ds-section__title {
+  font-size: var(--text-h2);
+  font-weight: 900;
+  line-height: 1.04;
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+  color: var(--color-black);
+}
+
+.ds-section__lead {
+  font-size: 1.08rem;
+  color: var(--color-text-dark-muted);
+}
+
+/* ---------- Sprite Sheet ---------- */
+.ds-sprite {
+  display: inline-block;
+  background-repeat: no-repeat;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  flex-shrink: 0;
+}
+
+@keyframes ds-sprite-play {
+  from {
+    background-position-x: 0;
+  }
+  to {
+    background-position-x: 100%;
+  }
+}
+
+/* ---------- Video Stage (Clean Editorial Gallery) ---------- */
+.ds-video-stage {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.ds-video-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.ds-video-tab {
+  min-height: 40px;
+  padding: 0.45rem 1rem;
+  border-radius: 6px;
+  border: 1px solid #d1d8e0;
+  background-color: var(--color-white);
+  color: var(--color-text-dark-muted);
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  transition:
+    background-color var(--dur-fast) var(--ease-snappy),
+    color var(--dur-fast) var(--ease-snappy),
+    border-color var(--dur-fast) var(--ease-snappy);
+}
+
+.ds-video-tab:hover {
+  color: var(--color-black);
+  border-color: var(--color-black);
+}
+
+.ds-video-tab--active {
+  background-color: var(--color-black);
+  color: var(--color-white);
+  border-color: var(--color-black);
+}
+
+.ds-video-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background-color: #0b0e13;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ds-video-frame--portrait {
+  background-color: #11151c;
+}
+
+.ds-video-portrait-shell {
+  height: 100%;
+  aspect-ratio: 9 / 16;
+  max-width: 100%;
+  background-color: #000000;
+  overflow: hidden;
+}
+
+.ds-video-el,
+.ds-video-iframe {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border: 0;
+}
+
+.ds-video-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.28);
+  border: 0;
+  cursor: pointer;
+}
+
+.ds-video-play-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  padding: 0.85rem 1.75rem;
+  border-radius: 6px;
+  background-color: var(--color-white);
+  color: var(--color-black);
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.ds-video-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+  padding-top: var(--space-2);
+}
+
+.ds-video-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.ds-video-meta__title {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--color-black);
+}
+
+.ds-video-meta__desc {
+  font-size: var(--text-sm);
+  color: var(--color-text-dark-muted);
+}
+
+.ds-video-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+@media (max-width: 767px) {
+  .ds-btn--mobile-full {
+    width: 100%;
+  }
+
+  .ds-video-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ds-video-tab:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+
+  .ds-video-frame--portrait {
+    aspect-ratio: 9 / 16;
+    max-height: 78svh;
+    margin-inline: auto;
+    max-width: 390px;
+  }
+
+  .ds-video-portrait-shell {
+    width: 100%;
+    height: 100%;
+  }
+}

@@ -1,0 +1,398 @@
+/* ==========================================================================
+   Ice Drifter Game Page Theme (Scoped strictly to .icedrifter-page)
+   Grounded in the game's actual Unity art:
+   - Ocean Teal (#3D9EA3 / #44A9AC) from Water Background color.png
+   - Frost Snow (#EFF9FB) & Ice Cliff Shadow (#93CEDB)
+   - Warm Parchment (#F5EED8 / #CBB98E) from Banner.png
+   - Ink Outline (#1B2632) & PixelOperator headings from Assets/Font/
+   - Tactile Arcade Buttons from BigBlueButton & BigRedButton
+   ========================================================================== */
+
+.icedrifter-page {
+  --id-ink: #1b2632;
+  --id-ocean: #3d9ea3;
+  --id-ocean-deep: #2a7c84;
+  --id-frost: #eff9fb;
+  --id-ice-edge: #93cedb;
+  --id-parchment: #f5eed8;
+  --id-parchment-card: #fffdf5;
+  --id-parchment-edge: #cbb98e;
+  --id-coral: #ee5656;
+  --id-coral-hover: #f76868;
+  --id-gold: #f8e15e;
+  --id-teal-btn: #3e9aa3;
+  --id-teal-btn-hover: #49aeb8;
+  --id-ivory: #f4ecd8;
+  --id-grass: #66b852;
+  --id-ice-normal: #8ce0f0;
+  --id-ice-slip: #529ec4;
+
+  background-color: var(--id-frost);
+  color: var(--id-ink);
+}
+
+/* ---------- Game Hero with Real Pixel Logo ---------- */
+.icedrifter-page .hero-video {
+  background-color: #163b47;
+  border-bottom: 4px solid var(--id-ink);
+}
+
+.icedrifter-page .hero-video__scrim {
+  background: linear-gradient(
+    180deg,
+    rgba(16, 44, 56, 0.2) 0%,
+    rgba(16, 44, 56, 0.32) 48%,
+    rgba(14, 34, 44, 0.86) 100%
+  );
+}
+
+.id-hero-title {
+  font-family: var(--font-pixel);
+  font-size: clamp(3.5rem, 8vw, 6.25rem);
+  font-weight: 700;
+  line-height: 0.9;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #dff7fc;
+  -webkit-text-stroke: 3px var(--id-ink);
+  paint-order: stroke fill;
+  text-shadow: 0 6px 0 var(--id-ink);
+}
+
+.icedrifter-page .hero-video__crumb {
+  padding: 0.35rem 0.8rem;
+  border-radius: 6px;
+  background-color: rgba(27, 38, 50, 0.82);
+  border: 2px solid rgba(244, 236, 216, 0.45);
+  font-family: var(--font-pixel);
+  font-size: 1.05rem;
+  letter-spacing: 0.05em;
+  color: var(--id-ivory);
+}
+
+.icedrifter-page .hero-video__crumb:hover {
+  background-color: var(--id-ink);
+  border-color: var(--id-gold);
+}
+
+.icedrifter-page .hero-video__lead {
+  color: #edf8fa;
+  font-size: clamp(1.05rem, 1.4vw, 1.22rem);
+}
+
+/* ---------- In-Game Tactile Arcade Buttons on /icedrifter ---------- */
+.icedrifter-page .ds-btn {
+  font-family: var(--font-pixel);
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: none;
+  border: 3px solid var(--id-ink);
+  border-radius: 10px;
+  min-height: 52px;
+  padding: 0.65rem 1.65rem;
+}
+
+.icedrifter-page .ds-btn--primary {
+  background-color: var(--id-coral);
+  color: #ffffff;
+  box-shadow:
+    inset 0 0 0 3px var(--id-gold),
+    0 5px 0 var(--id-ink);
+}
+
+.icedrifter-page .ds-btn--primary:hover {
+  background-color: var(--id-coral-hover);
+  transform: translateY(-2px);
+  box-shadow:
+    inset 0 0 0 3px var(--id-gold),
+    0 7px 0 var(--id-ink);
+}
+
+.icedrifter-page .ds-btn--primary:active {
+  transform: translateY(3px);
+  box-shadow:
+    inset 0 0 0 3px var(--id-gold),
+    0 2px 0 var(--id-ink);
+}
+
+.icedrifter-page .ds-btn--ghost {
+  background-color: var(--id-teal-btn);
+  color: #ffffff;
+  box-shadow:
+    inset 0 0 0 3px var(--id-ivory),
+    0 5px 0 var(--id-ink);
+}
+
+.icedrifter-page .ds-btn--ghost:hover {
+  background-color: var(--id-teal-btn-hover);
+  transform: translateY(-2px);
+  box-shadow:
+    inset 0 0 0 3px var(--id-ivory),
+    0 7px 0 var(--id-ink);
+}
+
+.icedrifter-page .ds-btn--ghost:active {
+  transform: translateY(3px);
+  box-shadow:
+    inset 0 0 0 3px var(--id-ivory),
+    0 2px 0 var(--id-ink);
+}
+
+.icedrifter-page .ds-btn--sm {
+  font-size: 1.15rem;
+  min-height: 42px;
+  padding: 0.45rem 1.15rem;
+}
+
+/* ---------- Section Headings (PixelOperator In-Game Typography) ---------- */
+.icedrifter-page .ds-section__title,
+.icedrifter-page .editorial-split__title {
+  font-family: var(--font-pixel);
+  font-size: clamp(2.25rem, 4.4vw, 3.5rem);
+  font-weight: 700;
+  text-transform: none;
+  letter-spacing: 0.02em;
+  line-height: 0.98;
+  color: var(--id-ink);
+}
+
+.icedrifter-page .editorial-split__kicker {
+  font-family: var(--font-pixel);
+  font-size: 1.1rem;
+  letter-spacing: 0.08em;
+  color: var(--id-ocean-deep);
+}
+
+/* ---------- Trailer Band (Game's Signature Sea Teal Ocean) ---------- */
+.icedrifter-page #trailer.ds-section {
+  background:
+    radial-gradient(circle at 18% 20%, rgba(255, 255, 255, 0.14), transparent 42%),
+    linear-gradient(180deg, #44a9ac 0%, #348d94 100%);
+  color: #ffffff;
+  border-bottom: 4px solid var(--id-ink);
+}
+
+.icedrifter-page #trailer .ds-section__title {
+  color: #ffffff;
+  text-shadow: 0 3px 0 var(--id-ink);
+}
+
+.icedrifter-page #trailer .ds-section__lead {
+  color: #e6f9fb;
+}
+
+.icedrifter-page #trailer .ds-video-frame {
+  border: 4px solid var(--id-ink);
+  border-radius: 14px;
+  box-shadow:
+    inset 0 0 0 3px var(--id-ivory),
+    0 8px 0 var(--id-ink);
+}
+
+.icedrifter-page #trailer .ds-video-bar {
+  margin-top: var(--space-2);
+  padding: var(--space-4) var(--space-5);
+  border-radius: 12px;
+  border: 3px solid var(--id-ink);
+  background-color: var(--id-parchment-card);
+  box-shadow: 0 5px 0 var(--id-ink);
+}
+
+.icedrifter-page #trailer .ds-video-meta__title {
+  font-family: var(--font-pixel);
+  font-size: 1.35rem;
+  color: var(--id-ink);
+}
+
+/* ---------- World / Ice Surfaces Band (Frost Snow) ---------- */
+.icedrifter-page #world.ds-section {
+  background-color: var(--id-frost);
+  border-bottom: 4px solid var(--id-ink);
+}
+
+.icedrifter-page .editorial-split__media {
+  border: 3px solid var(--id-ink);
+  border-radius: 14px;
+  box-shadow: 0 7px 0 var(--id-ice-edge), 0 10px 0 var(--id-ink);
+}
+
+.icedrifter-page .surface-rows {
+  border-top: 0;
+  margin-top: var(--space-10);
+  padding-top: 0;
+  gap: var(--space-5);
+}
+
+.icedrifter-page .surface-row {
+  background-color: #ffffff;
+  border: 3px solid var(--id-ink);
+  border-radius: 12px;
+  padding: var(--space-5);
+  box-shadow: 0 5px 0 var(--id-ink);
+  position: relative;
+  overflow: hidden;
+}
+
+.icedrifter-page .surface-row::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 7px;
+}
+
+.icedrifter-page .surface-row--grass::before {
+  background-color: var(--id-grass);
+}
+
+.icedrifter-page .surface-row--ice1::before {
+  background-color: var(--id-ice-normal);
+}
+
+.icedrifter-page .surface-row--ice2::before {
+  background-color: var(--id-ice-slip);
+}
+
+.icedrifter-page .surface-row__title {
+  font-family: var(--font-pixel);
+  font-size: 1.45rem;
+  text-transform: none;
+  color: var(--id-ink);
+  margin-top: 0.25rem;
+}
+
+/* ---------- Gameplay Captures Band (Warm In-Game Parchment) ---------- */
+.icedrifter-page #gameplay.ds-section {
+  background-color: var(--id-parchment);
+  border-bottom: 4px solid var(--id-ink);
+}
+
+.icedrifter-page .shot-item {
+  background-color: var(--id-parchment-card);
+  border: 3px solid var(--id-ink);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow:
+    inset 0 -5px 0 var(--id-parchment-edge),
+    0 6px 0 var(--id-ink);
+  gap: 0;
+}
+
+.icedrifter-page .shot-item__frame {
+  border-radius: 0;
+  border-bottom: 3px solid var(--id-ink);
+}
+
+.icedrifter-page .shot-item__body {
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.icedrifter-page .shot-item__head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.icedrifter-page .shot-item__title {
+  font-family: var(--font-pixel);
+  font-size: 1.5rem;
+  text-transform: none;
+  color: var(--id-ink);
+}
+
+/* ---------- Animated Idle Characters Strip ---------- */
+.id-cast-strip {
+  margin-top: var(--space-10);
+}
+
+.id-cast-strip__title {
+  font-family: var(--font-pixel);
+  font-size: clamp(1.75rem, 3vw, 2.3rem);
+  color: var(--id-ink);
+  margin-bottom: var(--space-5);
+}
+
+.id-cast-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+.id-cast-card {
+  background-color: var(--id-parchment-card);
+  border: 3px solid var(--id-ink);
+  border-radius: 12px;
+  padding: var(--space-4) var(--space-3);
+  box-shadow:
+    inset 0 -4px 0 var(--id-parchment-edge),
+    0 5px 0 var(--id-ink);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.id-cast-card__stage {
+  height: 92px;
+  width: 100%;
+  border-radius: 8px;
+  background-color: #dff5f8;
+  border: 2px solid rgba(27, 38, 50, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.id-cast-card__name {
+  font-family: var(--font-pixel);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--id-ink);
+  text-align: center;
+}
+
+@media (max-width: 1024px) {
+  .id-cast-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .id-cast-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ---------- Platforms Band (Frost Snow) ---------- */
+.icedrifter-page #platforms.ds-section {
+  background-color: var(--id-frost);
+}
+
+.id-platforms-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-bottom: var(--space-8);
+}
+
+.icedrifter-page .platform-block {
+  border: 3px solid var(--id-ink);
+  border-radius: 14px;
+  background-color: #ffffff;
+  padding: var(--space-6);
+  box-shadow: 0 6px 0 var(--id-ink);
+}
+
+.icedrifter-page .platform-block__title {
+  font-family: var(--font-pixel);
+  font-size: 1.65rem;
+  text-transform: none;
+  color: var(--id-ink);
+}

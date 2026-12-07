@@ -1,0 +1,7 @@
+{
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/icedrifter", "destination": "/icedrifter/index.html" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

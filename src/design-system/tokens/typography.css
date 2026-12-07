@@ -1,0 +1,45 @@
+/* ==========================================================================
+   YooiGames & IceDrift Design System — Typography Tokens
+   Bold geometric studio headlines (Outfit) + crisp body (Plus Jakarta Sans)
+   + PixelOperator for authentic IceDrift game badges & accents.
+   ========================================================================== */
+
+@font-face {
+  font-family: 'PixelOperator';
+  src: url('/fonts/PixelOperator.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'PixelOperator';
+  src: url('/fonts/PixelOperator-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --font-display: 'Outfit', system-ui, -apple-system, sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-pixel: 'PixelOperator', 'Courier New', monospace;
+
+  /* Bold Studio Scale */
+  --text-hero: clamp(3rem, 7vw, 5.75rem);
+  --text-h2: clamp(2rem, 4vw, 3.25rem);
+  --text-h3: clamp(1.35rem, 2vw, 1.7rem);
+  --text-lead: clamp(1.05rem, 1.35vw, 1.25rem);
+  --text-body: 1rem;
+  --text-sm: 0.875rem;
+  --text-xs: 0.75rem;
+
+  /* Line Heights */
+  --leading-tight: 1.02;
+  --leading-snug: 1.15;
+  --leading-normal: 1.65;
+
+  /* Tracking */
+  --tracking-display: -0.02em;
+  --tracking-badge: 0.08em;
+}

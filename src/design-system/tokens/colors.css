@@ -1,0 +1,45 @@
+/* ==========================================================================
+   YooiGames & IceDrift Design System — Bold Studio Color Tokens
+   Clean crisp white & studio black framing so colorful IceDrift game art pops!
+   ========================================================================== */
+
+:root {
+  /* Studio Neutrals */
+  --color-black: #000000;
+  --color-ink: #111827;
+  --color-ink-soft: #4b5563;
+  --color-white: #ffffff;
+  --color-surface-light: #f4f7fb;
+  --color-border-subtle: #e5eaf0;
+
+  /* Signature Vibrant Blue & Ocean Aqua */
+  --color-brand-blue: #2d85f3;
+  --color-brand-blue-hover: #1b73e2;
+  --color-brand-blue-dark: #145cc0;
+  --color-sea-teal: #2eb6c4;
+  --color-sea-teal-deep: #147a8c;
+  --color-sky-top: #7ee3f5;
+  --color-sky-mid: #38c2d6;
+
+  /* Joyful Game Accents */
+  --color-coral: #ff4f5a;
+  --color-coral-hover: #f03a45;
+  --color-gold: #ffd43b;
+  --color-grass: #4dc454;
+
+  /* Semantic Text */
+  --color-text-dark: #111827;
+  --color-text-dark-muted: #526071;
+  --color-text-light: #ffffff;
+  --color-text-light-muted: rgba(255, 255, 255, 0.84);
+
+  /* Compatibility aliases */
+  --color-snow: #ffffff;
+  --color-cream: #ffffff;
+  --color-parchment: #f4f7fb;
+  --color-bg-deep: #000000;
+  --color-bg-slate: #111827;
+  --color-teal-primary: #2d85f3;
+  --color-gold-trim: #ffd43b;
+  --color-ice-bright: #7ee3f5;
+}
