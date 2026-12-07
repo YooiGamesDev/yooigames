@@ -5,7 +5,7 @@ import { SOCIAL_LINKS } from './media';
  * Set VITE_SITE_URL in .env.production (e.g., https://yooigames.com) before deploying.
  */
 export const SITE_URL = (
-  (import.meta.env.VITE_SITE_URL as string | undefined) || 'https://yooigames.com'
+  (import.meta.env.VITE_SITE_URL as string | undefined) || 'https://yooigames.vercel.app'
 ).replace(/\/+$/, '');
 
 export interface RouteSeoConfig {

@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /*?*design-system*
 
-Sitemap: https://yooigames.com/sitemap.xml
+Sitemap: https://yooigames.vercel.app/sitemap.xml

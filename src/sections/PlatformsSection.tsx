@@ -28,8 +28,8 @@ export function PlatformsSection() {
         <div className="platform-block">
           <h3 className="platform-block__title">Offline &amp; Online</h3>
           <p className="platform-block__desc">
-            Play solo offline at your own pace, or join online multiplayer sessions through Epic
-            Online Services.
+            Play solo offline at your own pace, or jump into online multiplayer sessions with
+            friends.
           </p>
         </div>
       </div>

@@ -10,7 +10,7 @@ import react from '@vitejs/plugin-react';
  * metadata immediately without executing JavaScript.
  */
 function staticRouteSeoPlugin(): Plugin {
-  const siteUrl = (process.env.VITE_SITE_URL || 'https://yooigames.com').replace(/\/+$/, '');
+  const siteUrl = (process.env.VITE_SITE_URL || 'https://yooigames.vercel.app').replace(/\/+$/, '');
 
   return {
     name: 'yooi-static-route-seo',
@@ -20,8 +20,8 @@ function staticRouteSeoPlugin(): Plugin {
       if (!fs.existsSync(indexFile)) return;
 
       let baseHtml = fs.readFileSync(indexFile, 'utf8');
-      if (siteUrl !== 'https://yooigames.com') {
-        baseHtml = baseHtml.replaceAll('https://yooigames.com', siteUrl);
+      if (siteUrl !== 'https://yooigames.vercel.app') {
+        baseHtml = baseHtml.replaceAll('https://yooigames.vercel.app', siteUrl);
         fs.writeFileSync(indexFile, baseHtml, 'utf8');
       }
 

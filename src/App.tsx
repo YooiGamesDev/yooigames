@@ -7,8 +7,10 @@ import { Footer } from './sections/Footer';
 import { Navbar, type AppRoute } from './sections/Navbar';
 
 function resolveRouteFromLocation(): AppRoute {
-  const params = new URLSearchParams(window.location.search);
-  if (params.has('design-system')) return 'design-system';
+  if (import.meta.env.DEV) {
+    const params = new URLSearchParams(window.location.search);
+    if (params.has('design-system')) return 'design-system';
+  }
 
   const path = window.location.pathname.toLowerCase().replace(/\/+$/, '');
   if (path === '/icedrifter' || path === '/games/icedrift' || path === '/games/icedrifter') {
@@ -32,7 +34,7 @@ export function App() {
     let nextUrl = '/';
     if (nextRoute === 'icedrifter') {
       nextUrl = `/icedrifter${hash ?? ''}`;
-    } else if (nextRoute === 'design-system') {
+    } else if (nextRoute === 'design-system' && import.meta.env.DEV) {
       nextUrl = '/?design-system=1';
     } else {
       nextUrl = `/${hash ?? ''}`;
@@ -56,7 +58,7 @@ export function App() {
     }
   };
 
-  if (route === 'design-system') {
+  if (import.meta.env.DEV && route === 'design-system') {
     return <DesignSystemPreview onBack={() => navigate('home')} />;
   }
 

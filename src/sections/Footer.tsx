@@ -93,34 +93,6 @@ export function Footer({ currentRoute, onNavigate }: FooterProps) {
             </a>
             <span className="footer-studio">© Yooi Games Studio</span>
           </div>
-
-          <div className="footer-bottom__links">
-            <a
-              href="/"
-              onClick={(e) => {
-                e.preventDefault();
-                onNavigate('home');
-              }}
-            >
-              Studio
-            </a>
-            <a
-              href="/icedrifter"
-              onClick={(e) => {
-                e.preventDefault();
-                onNavigate('icedrifter');
-              }}
-            >
-              Ice Drifter
-            </a>
-            <button
-              type="button"
-              className="footer-ds-btn"
-              onClick={() => onNavigate('design-system')}
-            >
-              Design System
-            </button>
-          </div>
         </div>
       </div>
     </footer>
